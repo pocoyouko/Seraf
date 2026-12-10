@@ -1,12 +1,12 @@
 {
   "name": "Rotina de Férias",
-  "short_name": "Minha Rotina",
+  "short_name": "Rotina",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0e1511",
-  "theme_color": "#17251f",
-  "description": "Checklist diário de estudos, exercícios, leitura e lazer.",
+  "background_color": "#090e19",
+  "theme_color": "#123a83",
+  "description": "Painel pessoal de rotina, metas, matemática e treinos.",
   "icons": [
     {
       "src": "icon.svg",

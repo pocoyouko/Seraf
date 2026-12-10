@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#17251f">
+<meta name="theme-color" content="#123a83">
 <meta name="description" content="Rotina de férias: exercícios, matemática, leitura, filosofia e lazer.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <title>Rotina de Férias</title>
 <style>
-:root{color-scheme:dark;--bg:#0e1511;--panel:#17231c;--panel2:#1d2c23;--line:#2c4033;--text:#f2f5f1;--muted:#a6b5aa;--green:#a5d9b2;--gold:#e9c77f}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#304b38 0%,#111a14 48%,#0e1511 80%);color:var(--text);font:15px/1.48 system-ui,-apple-system,Segoe UI,sans-serif}
-.app{max-width:720px;margin:auto;padding:22px 15px 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--green);font-weight:850}.title{font-size:clamp(28px,7vw,38px);line-height:1.1;letter-spacing:-.045em;margin:6px 0}.subtitle{font-size:13px;color:var(--muted)}.brandmark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,#365d42,#203a29);border:1px solid #55745c;font-size:24px;flex:none}
+:root{color-scheme:dark;--bg:#090e19;--panel:#111d33;--panel2:#18294a;--line:#263e68;--text:#f3f6ff;--muted:#a8b7d2;--green:#78aaff;--gold:#a9c9ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#1c4387 0%,#101a2e 48%,#090e19 80%);color:var(--text);font:15px/1.48 system-ui,-apple-system,Segoe UI,sans-serif}
+.app{max-width:720px;margin:auto;padding:22px 15px 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--green);font-weight:850}.title{font-size:clamp(28px,7vw,38px);line-height:1.1;letter-spacing:-.045em;margin:6px 0}.subtitle{font-size:13px;color:var(--muted)}.brandmark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,#2864c7,#17366e);border:1px solid #477bd0;font-size:24px;flex:none}
 .datebar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 2px 12px}.datebar strong{text-transform:capitalize}.datebar span{font-size:12px;color:var(--muted)}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{padding:14px;border-radius:17px;background:linear-gradient(145deg,#203127,#17231c);border:1px solid var(--line)}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font-size:27px;margin:2px 0;font-variant-numeric:tabular-nums}.progress-wrap{margin:13px 2px 0}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:7px}.bar{height:8px;border-radius:99px;background:#304238;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#79bd8e,#c5e8cb);border-radius:99px;transition:width .2s}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:5px;margin:21px 0 15px;background:#101a14;border:1px solid var(--line);border-radius:15px}.tab{border:0;border-radius:10px;padding:10px 3px;background:transparent;color:var(--muted);font-size:12px;font-weight:750}.tab.active{background:#35523d;color:#f2fff4}.tab .tabicon{display:block;font-size:17px;margin-bottom:2px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{padding:14px;border-radius:17px;background:linear-gradient(145deg,#1b3156,#111d33);border:1px solid var(--line)}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font-size:27px;margin:2px 0;font-variant-numeric:tabular-nums}.progress-wrap{margin:13px 2px 0}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:7px}.bar{height:8px;border-radius:99px;background:#263b5f;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3478ee,#9cc2ff);border-radius:99px;transition:width .2s}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:5px;margin:21px 0 15px;background:#0d1628;border:1px solid var(--line);border-radius:15px}.tab{border:0;border-radius:10px;padding:10px 3px;background:transparent;color:var(--muted);font-size:12px;font-weight:750}.tab.active{background:#245cc0;color:#ffffff}.tab .tabicon{display:block;font-size:19px;margin-bottom:3px;filter:drop-shadow(0 1px 2px #0006)}
 .section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:17px 2px 10px}.section-head h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:12px}
 .group-title{display:flex;align-items:center;gap:8px;color:var(--green);font-size:11px;letter-spacing:.14em;font-weight:850;margin:18px 4px 9px}.group-title:after{content:"";height:1px;flex:1;background:var(--line)}
-.card{background:linear-gradient(145deg,#1c2a21,#152019);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px}
-.task{display:flex;align-items:flex-start;gap:10px;padding:12px 1px;border-bottom:1px solid rgba(150,180,155,.12)}.task:last-child{border-bottom:0}.check{appearance:none;width:21px;height:21px;flex:none;border:1.7px solid #718779;border-radius:7px;background:transparent;display:grid;place-items:center;margin:2px 0 0}.check:checked{background:#91cda0;border-color:#91cda0}.check:checked:after{content:"✓";color:#132017;font-weight:900;font-size:14px}
-.taskicon{width:34px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:18px;background:#293b2e;border:1px solid #3a5541}.taskmain{min-width:0;flex:1}.tasktop{display:flex;justify-content:space-between;align-items:center;gap:8px}.time{font-size:12px;color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums}.duration{font-size:10px;color:var(--muted);white-space:nowrap}.taskname{font-size:14px;font-weight:750;margin-top:2px}.desc{font-size:12px;color:#b1beb4;line-height:1.45;margin-top:3px}.task.done .taskname,.task.done .desc{text-decoration:line-through;color:#7e9083}
-.btn,input,select{font:inherit}.btn{border:1px solid var(--line);background:#31503a;color:#f3fff4;padding:11px 14px;border-radius:12px;font-weight:750}.btn.secondary{background:#202d25;color:var(--muted)}.btnrow{display:flex;gap:8px;flex-wrap:wrap}
-.addrow{display:flex;gap:8px;margin-top:12px}.addrow input{min-width:0;flex:1;background:#101a14;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px;outline:none}.addrow input:focus{border-color:var(--green)}
+.card{background:linear-gradient(145deg,#172846,#111c30);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px}
+.task{display:flex;align-items:flex-start;gap:10px;padding:12px 1px;border-bottom:1px solid rgba(150,180,155,.12)}.task:last-child{border-bottom:0}.check{appearance:none;width:21px;height:21px;flex:none;border:1.7px solid #6f8dbd;border-radius:7px;background:transparent;display:grid;place-items:center;margin:2px 0 0}.check:checked{background:#4b8cff;border-color:#4b8cff}.check:checked:after{content:"✓";color:#ffffff;font-weight:900;font-size:14px}
+.taskicon{box-shadow:inset 0 1px 0 #ffffff12;width:36px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:18px;background:#1b3768;border:1px solid #315da2}.taskmain{min-width:0;flex:1}.tasktop{display:flex;justify-content:space-between;align-items:center;gap:8px}.time{font-size:12px;color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums}.duration{font-size:10px;color:var(--muted);white-space:nowrap}.taskname{font-size:14px;font-weight:750;margin-top:2px}.desc{font-size:12px;color:#b1beb4;line-height:1.45;margin-top:3px}.task.done .taskname,.task.done .desc{text-decoration:line-through;color:#7e9083}
+.btn,input,select{font:inherit}.btn{border:1px solid #477bd0;background:linear-gradient(135deg,#3478ee,#2454ad);color:#ffffff;padding:11px 14px;border-radius:12px;font-weight:750}.btn.secondary{background:#17243b;color:var(--muted)}.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+.addrow{display:flex;gap:8px;margin-top:12px}.addrow input{min-width:0;flex:1;background:#0d1628;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px;outline:none}.addrow input:focus{border-color:var(--green)}
 .todoitem{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid rgba(150,180,155,.12)}.todoitem span{flex:1;font-size:14px;overflow-wrap:anywhere}.todoitem.done span{text-decoration:line-through;color:var(--muted)}.delete{border:0;background:transparent;color:#e3a39a;font-size:20px;padding:2px 8px}
-.guidecard{display:flex;gap:12px;padding:14px;margin-bottom:10px;border-radius:16px;background:linear-gradient(145deg,#1c2a21,#152019);border:1px solid var(--line)}.guideicon{width:40px;height:40px;border-radius:13px;background:#2b4031;border:1px solid #3a5742;display:grid;place-items:center;font-size:21px;flex:none}.guidebody{min-width:0}.guidebody h3{font-size:14px;margin:0 0 3px}.guidebody p{font-size:12px;color:#b1beb4;line-height:1.5;margin:0}.guidebody .when{font-size:10px;color:var(--gold);font-weight:800;margin-bottom:4px}
+.guidecard{display:flex;gap:12px;padding:14px;margin-bottom:10px;border-radius:16px;background:linear-gradient(145deg,#172846,#111c30);border:1px solid var(--line)}.guideicon{box-shadow:inset 0 1px 0 #ffffff12;width:42px;height:40px;border-radius:13px;background:#1b3768;border:1px solid #315da2;display:grid;place-items:center;font-size:21px;flex:none}.guidebody{min-width:0}.guidebody h3{font-size:14px;margin:0 0 3px}.guidebody p{font-size:12px;color:#b1beb4;line-height:1.5;margin:0}.guidebody .when{font-size:10px;color:var(--gold);font-weight:800;margin-bottom:4px}
 .note{font-size:11px;color:var(--muted);line-height:1.5;margin:13px 3px}.hidden{display:none!important}.footer{text-align:center;color:#819187;font-size:10px;margin-top:22px}
 @media(min-width:600px){.app{padding-top:32px}.card{padding:15px 18px}.task{padding:13px 3px}.desc{font-size:13px}}
 </style>
@@ -42,8 +42,21 @@
 </nav>
 <section id="routine"><div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div><div id="routineList"></div><div class="note">Os horários são referências flexíveis. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia.</div><button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button></section>
 <section id="todo" class="hidden"><div class="section-head"><h2>Minhas tarefas</h2><span class="muted">Extras do dia</span></div><div class="card"><div class="muted">Anote algo que você quer resolver hoje.</div><form class="addrow" id="todoForm"><input id="todoInput" maxlength="100" placeholder="Ex.: revisar funções..." autocomplete="off"><button class="btn" type="submit">Adicionar</button></form><div id="todoList" style="margin-top:12px"></div><div class="note">As tarefas extras ficam salvas neste aparelho e são organizadas por dia.</div></div></section>
-<section id="week" class="hidden"><div class="section-head"><h2>Movimento na semana</h2><span class="muted">Sugestão</span></div><div class="card" id="weekList"></div><div class="note">Respeite a recuperação. Se estiver cansado, troque uma sessão intensa por caminhada leve, mobilidade ou descanso.</div></section>
-<section id="guide" class="hidden"><div class="section-head"><h2>Entenda cada momento</h2><span class="muted">O propósito da rotina</span></div><div id="guideList"></div><div class="note">O guia explica a intenção de cada bloco. Não é uma cobrança: use como orientação e adapte quando necessário.</div></section>
+<section id="week" class="hidden">
+<div class="section-head"><h2>Plano semanal</h2><span class="muted">Estudo + vida</span></div>
+<div class="card"><div class="group-title">METAS DA SEMANA</div><div id="weeklyGoals"></div></div>
+<div class="card"><div class="group-title">MATEMÁTICA • DIA A DIA</div><div id="mathWeek"></div></div>
+<div class="card"><div class="group-title">TREINOS E RECUPERAÇÃO</div><div id="weekList"></div></div>
+<div class="section-head"><h2>Metas do mês</h2><span class="muted">Ciclo de 4 semanas</span></div><div id="monthlyGoals"></div>
+<div class="note">O planejamento é uma trilha sugerida, não uma obrigação rígida. Se um conteúdo exigir mais tempo, conclua-o antes de avançar.</div>
+</section>
+<section id="guide" class="hidden">
+<div class="section-head"><h2>Guias práticos</h2><span class="muted">Como executar</span></div>
+<div class="group-title">TREINAMENTO FÍSICO</div><div id="trainingGuide"></div>
+<div class="group-title">MÉTODO DE ESTUDO • MATEMÁTICA</div><div id="mathGuide"></div>
+<div class="group-title">OUTROS MOMENTOS</div><div id="guideList"></div>
+<div class="note">Ajuste os treinos à sua experiência e às aulas de capoeira. Não tente compensar dias perdidos com sessões dobradas. Se houver dor, mal-estar ou cansaço persistente, interrompa e converse com um responsável/profissional.</div>
+</section>
 <div class="footer">Seus dados ficam armazenados neste aparelho, neste navegador.</div>
 </main>
 <script>
@@ -71,7 +84,15 @@ const routine=[
 ]]
 ];
 const guide=()=>routine.flatMap(([period,tasks])=>tasks.map(t=>({period,time:t[0],name:t[1],duration:t[2],icon:t[3],description:t[4]})));
-const weekly=[["Segunda-feira","🏋️","Treino de força A"],["Terça-feira","🚶","Cardio leve + mobilidade"],["Quarta-feira","🥋","Capoeira"],["Quinta-feira","🥋","Capoeira"],["Sexta-feira","🥋","Capoeira"],["Sábado","💪","Treino de força B"],["Domingo","🌿","Descanso e recuperação"]];
+const weekly=[
+["Segunda-feira","🧩","Fundamentos da Matemática + força A"],
+["Terça-feira","📐","Razão, proporção e regra de três + cardio leve"],
+["Quarta-feira","🔬","Notação científica + mobilidade/capoeira se houver"],
+["Quinta-feira","📊","Leitura e interpretação de gráficos + treino leve ou capoeira"],
+["Sexta-feira","📈","Função do 2º grau + capoeira/recuperação"],
+["Sábado","📝","Questões mistas + revisão de erros + movimento leve"],
+["Domingo","🌙","Descanso, leitura livre e planejamento da próxima semana"]
+];
 const $=s=>document.querySelector(s);
 const dateKey=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const key=()=>`vacation-${dateKey()}`;
@@ -100,20 +121,40 @@ function renderRoutine(){
   root.append(card);
  });
 }
+function makeGuideCard(icon,when,title,description){
+ const card=document.createElement("article");card.className="guidecard";
+ const ico=document.createElement("div");ico.className="guideicon";ico.textContent=icon;
+ const body=document.createElement("div");body.className="guidebody";
+ const w=document.createElement("div");w.className="when";w.textContent=when;
+ const h=document.createElement("h3");h.textContent=title;
+ const p=document.createElement("p");p.textContent=description;
+ body.append(w,h,p);card.append(ico,body);return card;
+}
 function renderGuide(){
  const root=$("#guideList");root.innerHTML="";
  routine.forEach(([period,tasks])=>{
   const heading=document.createElement("div");heading.className="group-title";heading.textContent=period;root.append(heading);
-  tasks.forEach(t=>{
-   const card=document.createElement("article");card.className="guidecard";
-   const ico=document.createElement("div");ico.className="guideicon";ico.textContent=t[3];
-   const body=document.createElement("div");body.className="guidebody";
-   const when=document.createElement("div");when.className="when";when.textContent=t[0]+(t[2]?" • "+t[2]:"");
-   const title=document.createElement("h3");title.textContent=t[1];
-   const desc=document.createElement("p");desc.textContent=t[4];
-   body.append(when,title,desc);card.append(ico,body);root.append(card);
-  });
+  tasks.forEach(t=>root.append(makeGuideCard(t[3],t[0]+(t[2]?" • "+t[2]:""),t[1],t[4])));
  });
+ const training=[
+ ["🏋️","SEGUNDA • FORÇA A","Corpo inteiro, técnica primeiro","Aquecimento leve de 5–8 min. Faça 2 séries confortáveis de agachamento sem peso, flexão inclinada ou na parede, ponte de glúteos e remada com mochila leve (se souber executar com segurança). Termine com mobilidade suave. Descanse entre séries; pare antes de perder a técnica."],
+ ["🚶","TERÇA • CARDIO E MOBILIDADE","Movimento moderado","Faça uma caminhada em ritmo confortável ou bicicleta leve por cerca de 20–30 min. Depois, mobilidade suave de tornozelos, quadris, coluna torácica e ombros. Deve conseguir conversar durante o cardio."],
+ ["🥋","QUARTA • CAPOEIRA OU RECUPERAÇÃO","A aula conta como treino","Se tiver capoeira, considere-a a atividade principal do dia e não acrescente treino intenso. Se não tiver, faça 15–20 min de mobilidade, equilíbrio e caminhada leve."],
+ ["🤸","QUINTA • TÉCNICA E MOBILIDADE","Coordenação sem exaustão","Priorize movimentos técnicos que já conhece, equilíbrio, mobilidade de quadril e ombros. Se houver capoeira, faça apenas a aula. Não pratique movimentos novos ou difíceis sem orientação."],
+ ["🥋","SEXTA • CAPOEIRA OU ATIVIDADE LEVE","Qualidade acima de quantidade","Se houver capoeira, ela substitui o treino. Caso contrário, escolha uma caminhada, brincadeira ativa ou sessão leve de mobilidade. Evite transformar todos os dias em treino intenso."],
+ ["💪","SÁBADO • FORÇA B","Repetir padrões com controle","Aquecimento de 5–8 min. Faça 2 séries confortáveis de sentar e levantar de uma cadeira, elevação de panturrilhas, bird-dog e prancha curta com apoio dos joelhos ou mãos elevadas. Priorize controle e respiração; não treine até a exaustão."],
+ ["🌿","DOMINGO • DESCANSO","Recuperar também é treinar","Sem treino estruturado. Passeio tranquilo e alongamento leve são opcionais. Use o dia para recuperar energia."]
+ ];
+ const tg=$("#trainingGuide");tg.innerHTML="";training.forEach(x=>tg.append(makeGuideCard(...x)));
+ const math=[
+ ["🎯","ANTES DA AULA","Defina um objetivo pequeno","Escolha um tópico específico do cronograma do dia. Veja o que já sabe e anote 1–2 dúvidas. Não comece vários assuntos ao mesmo tempo."],
+ ["▶️","DURANTE O SPRINT/AULA","Assista ativamente, não como série","Divida um Sprint de 8 horas em blocos de aproximadamente 45–60 min ao longo de vários dias. Pause antes da resolução, tente fazer a questão e só depois veja a explicação. Anote fórmulas com significado e um exemplo resolvido por você."],
+ ["✍️","DEPOIS DA AULA","Feche o vídeo e recupere de memória","Escreva, sem olhar, as ideias principais e refaça 2 exemplos. Se não conseguir explicar o método, volte apenas ao trecho necessário."],
+ ["🧮","QUESTÕES","Prática no mesmo tópico","Comece com 6–10 questões básicas para entender o procedimento; depois faça 5–8 intermediárias. Aumente a quantidade conforme ganhar segurança. Corrija todas e registre por que errou: conceito, conta, interpretação ou distração."],
+ ["📚","LIVROS","Use como apoio, não como segundo curso paralelo","Escolha um livro quando precisar de uma explicação alternativa, exemplos graduais ou mais exercícios. Leia a teoria do tópico estudado e resolva uma seleção de exercícios. Não precisa assistir a todo o Sprint e ler o capítulo inteiro no mesmo dia."],
+ ["🔁","REVISÃO","Volte aos erros","No dia seguinte, refaça 2–3 questões erradas sem consultar a resolução. No sábado, faça uma lista mista dos conteúdos da semana e atualize seu caderno de erros."]
+ ];
+ const mg=$("#mathGuide");mg.innerHTML="";math.forEach(x=>mg.append(makeGuideCard(...x)));
 }
 function renderTodos(){
  const root=$("#todoList");root.innerHTML="";
@@ -134,8 +175,40 @@ function renderStats(){
  $("#progressText").textContent=`${done} de ${n}`;$("#progressBar").style.width=p+"%";
 }
 function renderWeek(){
+ const goals=$("#weeklyGoals");goals.innerHTML="";
+ [
+ ["📘","Matemática","Concluir os blocos planejados, fazer pelo menos 1 lista cumulativa e revisar os erros."],
+ ["🎧","Filosofia","Avançar nas transcrições e terminar a semana com as anotações organizadas."],
+ ["📖","Leitura","Manter sessões regulares de leitura e registrar uma ideia marcante."],
+ ["🏃","Movimento","Alternar força, cardio leve, capoeira e recuperação; não acumular treinos perdidos."],
+ ["🎮","Lazer","Reservar tempo de entretenimento sem deixar que ele atrapalhe o sono."]
+ ].forEach(([ic,t,d])=>goals.append(makeGuideCard(ic,"META SEMANAL",t,d)));
+ const mathDays=[
+ ["SEG • Fundamentos","Sprint Matemática Básica 1: operações, frações, potências e raízes (ou o próximo tópico pendente do seu mapa). Depois, 5–8 questões básicas."],
+ ["TER • Razão e proporção","Razão, proporção e regra de três — tópico que aparece no mapa da plataforma. Faça aula/teoria e 8–12 questões do mesmo assunto."],
+ ["QUA • Notação científica","Potências de 10, escrita e operações em notação científica. Revise erros e resolva 6–10 questões."],
+ ["QUI • Gráficos","Treinamento prático de gráficos: leitura de eixos, variação, tabelas e interpretação. Faça 8–10 questões contextualizadas."],
+ ["SEX • Função do 2º grau","Sprint de Funções: conceito de função, lei, gráfico, raízes, vértice e concavidade, conforme a aula. Pratique 6–10 questões."],
+ ["SÁB • Revisão cumulativa","Faça 12–15 questões misturadas dos assuntos da semana. Corrija com calma e refaça as que errou."],
+ ["DOM • Planejar e descansar","Sem conteúdo novo obrigatório. Revise o caderno de erros por 15 min se quiser e escolha o próximo bloco."]
+ ];
+ const md=$("#mathWeek");md.innerHTML="";mathDays.forEach(([t,d])=>md.append(makeGuideCard("📐", "ROTEIRO DE MATEMÁTICA",t,d)));
  const root=$("#weekList");root.innerHTML="";
- weekly.forEach(([day,icon,activity])=>{const row=document.createElement("div");row.className="task";const ico=document.createElement("span");ico.className="taskicon";ico.textContent=icon;const a=document.createElement("div");a.className="taskmain";const b=document.createElement("div");b.className="taskname";b.textContent=day;const c=document.createElement("div");c.className="desc";c.textContent=activity;a.append(b,c);row.append(ico,a);root.append(row)});
+ weekly.forEach(([day,icon,activity])=>{
+  const row=document.createElement("div");row.className="task";
+  const ico=document.createElement("span");ico.className="taskicon";ico.textContent=icon;
+  const a=document.createElement("div");a.className="taskmain";
+  const b=document.createElement("div");b.className="taskname";b.textContent=day;
+  const c=document.createElement("div");c.className="desc";c.textContent=activity;
+  a.append(b,c);row.append(ico,a);root.append(row);
+ });
+ const months=$("#monthlyGoals");months.innerHTML="";
+ [
+ ["1ª semana","Matemática Básica 1 + fundamentos; consolidar operações, frações, potências e raízes."],
+ ["2ª semana","Matemática Básica 2 + razão/proporção; avançar nos tópicos que ainda geram dificuldade."],
+ ["3ª semana","Sprint de Funções + geometria plana; estudar teoria e fazer listas graduais."],
+ ["4ª semana","Geometria espacial + análise combinatória; fechar com revisão cumulativa e simulado curto."]
+ ].forEach(([t,d],i)=>months.append(makeGuideCard(["1️⃣","2️⃣","3️⃣","4️⃣"][i],"CICLO MENSAL",t,d)));
 }
 function render(){renderRoutine();renderTodos();renderStats();renderWeek();renderGuide()}
 const now=new Date();
