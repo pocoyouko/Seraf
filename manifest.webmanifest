@@ -4,8 +4,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#02050b",
-  "theme_color": "#06152a",
+  "background_color": "#03040b",
+  "theme_color": "#160d2b",
   "description": "Sistema pessoal de missões, níveis, atributos e recompensas.",
   "icons": [
     {
