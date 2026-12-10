@@ -4,9 +4,9 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#05080f",
-  "theme_color": "#061329",
-  "description": "Sistema pessoal de missões, hábitos, estudos e evolução.",
+  "background_color": "#02050b",
+  "theme_color": "#06152a",
+  "description": "Sistema pessoal de missões, níveis, atributos e recompensas.",
   "icons": [
     {
       "src": "icon.svg",
