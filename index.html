@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17251f">
+<meta name="description" content="Sua rotina de férias: estudos, leitura, exercícios e lazer.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Rotina de Férias</title>
+<style>
+:root{color-scheme:dark;--bg:#101713;--panel:#19241e;--panel2:#202e26;--line:#304238;--text:#f1f5f1;--muted:#a7b6ab;--green:#9bd6ae;--green2:#315e43;--gold:#e7c47a;--blue:#9dc7e8;--red:#e99a91}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#24372b 0%,var(--bg) 48%);color:var(--text);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.app{max-width:720px;margin:auto;padding:22px 16px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--green);font-weight:800}.title{font-size:clamp(27px,7vw,38px);font-weight:800;letter-spacing:-.04em;margin:5px 0 2px}.subtitle{color:var(--muted);font-size:14px}.pill{border:1px solid var(--line);background:#1b2a21;color:var(--green);padding:7px 11px;border-radius:99px;font-size:12px;white-space:nowrap}
+.datebar{display:flex;align-items:center;justify-content:space-between;margin:20px 0 12px;gap:10px}.datebar strong{font-size:15px}.datebar span{color:var(--muted);font-size:12px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat,.card{background:linear-gradient(145deg,#1d2a22,#17221c);border:1px solid var(--line);border-radius:18px}.stat{padding:15px}.stat small{display:block;color:var(--muted);font-size:12px}.stat b{font-size:28px;display:block;margin-top:2px}.progress-wrap{margin-top:14px}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:7px}.bar{height:9px;background:#304238;border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#75b98c,#c2e8c9);border-radius:99px;transition:width .2s}
+.tabs{display:flex;gap:7px;margin:22px 0 14px;background:#121c16;padding:5px;border-radius:14px;border:1px solid var(--line)}.tab{flex:1;border:0;background:transparent;color:var(--muted);padding:10px 8px;border-radius:10px;font-weight:700;font-size:13px}.tab.active{background:#304b38;color:#effff2}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:18px 2px 10px}.section-head h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:12px}
+.card{padding:15px;margin-bottom:11px}.group-title{font-size:11px;letter-spacing:.13em;color:var(--green);font-weight:800;margin:18px 4px 9px}.task{display:flex;align-items:center;gap:12px;padding:11px 3px;border-bottom:1px solid rgba(120,150,130,.14)}.task:last-child{border-bottom:0}.check{appearance:none;width:22px;height:22px;flex:none;border:1.7px solid #718779;border-radius:7px;background:transparent;display:grid;place-items:center;margin:0}.check:checked{background:#8bc69b;border-color:#8bc69b}.check:checked:after{content:"✓";color:#132017;font-weight:900;font-size:15px}.task-main{min-width:0;flex:1}.task-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.time{font-size:12px;color:var(--gold);font-weight:750;font-variant-numeric:tabular-nums}.duration{font-size:11px;color:var(--muted)}.task-name{font-size:14px;font-weight:600;margin-top:2px}.task.done .task-name{text-decoration:line-through;color:#91a096}
+button,input,select{font:inherit}.addrow{display:flex;gap:8px;margin-top:12px}.addrow input{min-width:0;flex:1;background:#101a14;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 13px;outline:none}.addrow input:focus{border-color:var(--green)}.btn{border:1px solid var(--line);background:#2d4936;color:#f2fff4;padding:11px 14px;border-radius:12px;font-weight:750}.btn.secondary{background:#202d25;color:var(--muted)}.btn.danger{background:#392421;color:#f0b0a8;border-color:#684039}.todo-item{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid rgba(120,150,130,.14)}.todo-item span{flex:1;font-size:14px;overflow-wrap:anywhere}.todo-item.done span{text-decoration:line-through;color:var(--muted)}.delete{border:0;background:transparent;color:#d99b92;font-size:18px;padding:4px 8px}
+.panel-note{color:var(--muted);font-size:12px;line-height:1.5;margin:14px 2px}.hidden{display:none!important}.footer{margin-top:24px;text-align:center;color:#829389;font-size:11px}
+select{background:#101a14;color:var(--text);border:1px solid var(--line);padding:9px 10px;border-radius:10px}
+@media(min-width:600px){.app{padding-top:34px}.card{padding:18px}.task{padding:12px 4px}}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="top">
+ <div><div class="eyebrow">SEU ESPAÇO • SEU RITMO</div><h1 class="title">Rotina de Férias</h1><div class="subtitle">Disciplina para crescer. Tempo para aproveitar.</div></div>
+ <div class="pill">✦ 2026</div>
+</header>
+<div class="datebar"><strong id="todayLabel">Seu dia</strong><span id="dateLabel"></span></div>
+<section class="stats">
+ <div class="stat"><small>Tarefas da rotina</small><b id="doneCount">0/15</b><small>concluídas hoje</small></div>
+ <div class="stat"><small>Progresso</small><b id="percent">0%</b><small>um passo de cada vez</small></div>
+</section>
+<div class="progress-wrap"><div class="progress-label"><span>Progresso diário</span><span id="progressText">0 de 15</span></div><div class="bar"><i id="progressBar"></i></div></div>
+
+<nav class="tabs" aria-label="Seções">
+ <button class="tab active" data-tab="routine">Rotina</button>
+ <button class="tab" data-tab="todo">To-do List</button>
+ <button class="tab" data-tab="week">Semana</button>
+</nav>
+
+<section id="routine">
+ <div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div>
+ <div id="routineList"></div>
+ <div class="panel-note">Os horários são uma referência flexível. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia e seus compromissos.</div>
+ <button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button>
+</section>
+
+<section id="todo" class="hidden">
+ <div class="section-head"><h2>Minhas tarefas</h2><span class="muted">Tarefas extras do dia</span></div>
+ <div class="card">
+  <div class="muted">Anote algo que você quer resolver hoje.</div>
+  <form class="addrow" id="todoForm"><input id="todoInput" maxlength="100" placeholder="Ex.: revisar funções..." autocomplete="off"><button class="btn" type="submit">Adicionar</button></form>
+  <div id="todoList" style="margin-top:12px"></div>
+  <div class="panel-note">As tarefas extras também ficam salvas no aparelho e são organizadas por dia.</div>
+ </div>
+</section>
+
+<section id="week" class="hidden">
+ <div class="section-head"><h2>Movimento na semana</h2><span class="muted">Sugestão</span></div>
+ <div class="card" id="weekList"></div>
+ <div class="panel-note">Respeite a recuperação. Se estiver cansado, troque uma sessão intensa por caminhada leve, mobilidade ou descanso.</div>
+</section>
+<div class="footer">Seus dados ficam armazenados neste aparelho, neste navegador.</div>
+</main>
+<script>
+const routine=[
+ ["Manhã",[
+  ["06:30","Acordar, higiene e café da manhã","Começo tranquilo"],
+  ["07:00","Exercício físico","30–60 min"],
+  ["08:00","Banho e café",""],
+  ["08:30","Estudar matemática","1h30"],
+  ["10:00","Leitura","45 min"],
+  ["10:45","Intervalo","30 min"],
+  ["11:15","Transcrever áudios de filosofia","1h"]
+ ]],
+ ["Tarde",[
+  ["12:15","Almoço e descanso",""],
+  ["14:00","Entretenimento","1h30"],
+  ["16:00","Estudo complementar ou tempo livre","1h"],
+  ["17:00","Lazer, passeio ou capoeira",""]
+ ]],
+ ["Noite",[
+  ["19:00","Jantar",""],
+  ["20:00","Entretenimento","1h"],
+  ["21:00","Desacelerar e preparar para dormir",""],
+  ["22:00","Dormir",""]
+ ]]
+];
+const weekly=[
+ ["Segunda-feira","Treino de força A"],
+ ["Terça-feira","Cardio leve + mobilidade"],
+ ["Quarta-feira","Capoeira"],
+ ["Quinta-feira","Capoeira"],
+ ["Sexta-feira","Capoeira"],
+ ["Sábado","Treino de força B"],
+ ["Domingo","Descanso e recuperação"]
+];
+const $=s=>document.querySelector(s);
+const dateKey=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const key=()=>`vacation-${dateKey()}`;
+let data={};
+function load(){try{data=JSON.parse(localStorage.getItem(key()))||{done:[],todos:[]}}catch(e){data={done:[],todos:[]}}}
+function save(){localStorage.setItem(key(),JSON.stringify(data));render()}
+function allTasks(){return routine.flatMap(g=>g[1])}
+function renderRoutine(){
+ const root=$("#routineList");root.innerHTML="";
+ routine.forEach(([group,tasks])=>{
+  const h=document.createElement("div");h.className="group-title";h.textContent=group.toUpperCase();root.append(h);
+  const card=document.createElement("div");card.className="card";
+  tasks.forEach(t=>{
+   const id=t[0];const row=document.createElement("label");row.className="task"+(data.done.includes(id)?" done":"");
+   const check=document.createElement("input");check.type="checkbox";check.className="check";check.checked=data.done.includes(id);
+   check.addEventListener("change",()=>{data.done=check.checked?[...data.done,id]:data.done.filter(x=>x!==id);save()});
+   const main=document.createElement("div");main.className="task-main";
+   const top=document.createElement("div");top.className="task-top";
+   const time=document.createElement("span");time.className="time";time.textContent=t[0];
+   const dur=document.createElement("span");dur.className="duration";dur.textContent=t[2];
+   const name=document.createElement("div");name.className="task-name";name.textContent=t[1];
+   top.append(time,dur);main.append(top,name);row.append(check,main);card.append(row);
+  });
+  root.append(card);
+ });
+}
+function renderTodos(){
+ const root=$("#todoList");root.innerHTML="";
+ if(!data.todos.length){const p=document.createElement("p");p.className="muted";p.textContent="Nenhuma tarefa extra por enquanto.";root.append(p);return}
+ data.todos.forEach((t,i)=>{
+  const row=document.createElement("div");row.className="todo-item"+(t.done?" done":"");
+  const c=document.createElement("input");c.type="checkbox";c.className="check";c.checked=t.done;
+  c.addEventListener("change",()=>{data.todos[i].done=c.checked;save()});
+  const s=document.createElement("span");s.textContent=t.text;
+  const del=document.createElement("button");del.className="delete";del.type="button";del.textContent="×";del.setAttribute("aria-label","Excluir tarefa");
+  del.addEventListener("click",()=>{data.todos.splice(i,1);save()});
+  row.append(c,s,del);root.append(row);
+ });
+}
+function renderStats(){
+ const n=allTasks().length,done=data.done.length,p=Math.round(done/n*100);
+ $("#doneCount").textContent=`${done}/${n}`;$("#percent").textContent=p+"%";
+ $("#progressText").textContent=`${done} de ${n}`;$("#progressBar").style.width=p+"%";
+}
+function renderWeek(){
+ const root=$("#weekList");root.innerHTML="";
+ weekly.forEach(([day,activity])=>{const row=document.createElement("div");row.className="task";const a=document.createElement("div");a.className="task-main";const b=document.createElement("div");b.className="task-name";b.textContent=day;const c=document.createElement("div");c.className="muted";c.textContent=activity;a.append(b,c);row.append(a);root.append(row)});
+}
+function render(){renderRoutine();renderTodos();renderStats();renderWeek()}
+const now=new Date();
+$("#todayLabel").textContent=now.toLocaleDateString("pt-BR",{weekday:"long"});
+$("#dateLabel").textContent=now.toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"});
+load();render();
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===btn));
+ ["routine","todo","week"].forEach(id=>$("#"+id).classList.toggle("hidden",id!==btn.dataset.tab));
+}));
+$("#todoForm").addEventListener("submit",e=>{e.preventDefault();const text=$("#todoInput").value.trim();if(!text)return;data.todos.push({text,done:false});$("#todoInput").value="";save()});
+$("#resetDay").addEventListener("click",()=>{if(confirm("Reiniciar as marcações da rotina de hoje? Suas tarefas extras serão mantidas.")){data.done=[];save()}});
+if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}
+</script>
+</body>
+</html>

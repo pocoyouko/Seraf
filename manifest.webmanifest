@@ -1,0 +1,18 @@
+{
+  "name": "Rotina de Férias",
+  "short_name": "Minha Rotina",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101713",
+  "theme_color": "#17251f",
+  "description": "Checklist diário de estudos, exercícios, leitura e lazer.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
