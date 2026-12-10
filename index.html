@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#123a83">
-<meta name="description" content="Rotina de férias: exercícios, matemática, leitura, filosofia e lazer.">
+<meta name="description" content="SYSTEM AWAKENING — missões diárias, hábitos, estudos e evolução pessoal.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<title>Rotina de Férias</title>
+<title>SYSTEM AWAKENING</title>
 <style>
 :root{color-scheme:dark;--bg:#090e19;--panel:#111d33;--panel2:#18294a;--line:#263e68;--text:#f3f6ff;--muted:#a8b7d2;--green:#78aaff;--gold:#a9c9ff}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#1c4387 0%,#101a2e 48%,#090e19 80%);color:var(--text);font:15px/1.48 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -26,21 +26,33 @@
 .guidecard{display:flex;gap:12px;padding:14px;margin-bottom:10px;border-radius:16px;background:linear-gradient(145deg,#172846,#111c30);border:1px solid var(--line)}.guideicon{box-shadow:inset 0 1px 0 #ffffff12;width:42px;height:40px;border-radius:13px;background:#1b3768;border:1px solid #315da2;display:grid;place-items:center;font-size:21px;flex:none}.guidebody{min-width:0}.guidebody h3{font-size:14px;margin:0 0 3px}.guidebody p{font-size:12px;color:#b1beb4;line-height:1.5;margin:0}.guidebody .when{font-size:10px;color:var(--gold);font-weight:800;margin-bottom:4px}
 .note{font-size:11px;color:var(--muted);line-height:1.5;margin:13px 3px}.hidden{display:none!important}.footer{text-align:center;color:#819187;font-size:10px;margin-top:22px}
 @media(min-width:600px){.app{padding-top:32px}.card{padding:15px 18px}.task{padding:13px 3px}.desc{font-size:13px}}
+
+.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.calendar-head button{min-width:38px}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:12px}.cal-weekday{text-align:center;color:var(--muted);font-size:10px;font-weight:800;padding:4px 0}.cal-day{min-height:54px;border:1px solid var(--line);border-radius:11px;background:#0d1628;color:var(--text);padding:5px 2px;text-align:center;font:inherit}.cal-day strong{display:block;font-size:12px}.cal-day small{display:block;font-size:9px;color:var(--muted);margin-top:3px}.cal-day.has-data{background:#17366b;border-color:#3478ee}.cal-day.full{background:#245cc0;border-color:#76aaff}.cal-day.selected{outline:2px solid #a9c9ff;outline-offset:1px}.cal-day.today{box-shadow:inset 0 0 0 1px #a9c9ff}.cal-day.empty{visibility:hidden}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:10px}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:#17366b;margin-right:5px}.legend span:last-child:before{background:#245cc0}.habit-row{display:flex;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid var(--line)}.habit-row:last-child{border-bottom:0}.habit-row .habit-name{flex:1;font-size:13px;font-weight:700}.habit-row small{display:block;color:var(--muted);font-size:10px;font-weight:400}.mini-btn{border:1px solid var(--line);background:#17243b;color:var(--muted);border-radius:9px;padding:7px 9px;font-size:12px}.routine-actions{display:flex;gap:5px;margin-left:auto}.routine-actions button{border:1px solid var(--line);background:#17243b;color:var(--muted);border-radius:8px;padding:5px 7px;font-size:11px}.routine-add{display:grid;grid-template-columns:90px 1fr 75px;gap:7px;margin-top:12px}.routine-add input,.edit-input{min-width:0;width:100%;background:#0d1628;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px;font:inherit;font-size:12px}.routine-add input:nth-child(3){grid-column:1/2}.routine-add input:nth-child(4){grid-column:2/4}.routine-add button{grid-column:1/-1}.day-detail{margin-top:12px;padding:11px;border-radius:12px;background:#0d1628;border:1px solid var(--line);font-size:12px;color:var(--muted)}.day-detail b{color:var(--text)}
+@media(max-width:420px){.cal-day{min-height:48px}.routine-add{grid-template-columns:78px 1fr}.routine-add input:nth-child(3),.routine-add input:nth-child(4){grid-column:auto}.routine-add button{grid-column:1/-1}}
+
+.quest-banner{background:radial-gradient(circle at 100% 0%,#173c7a 0%,#111d33 48%,#0b1323 100%);border-color:#315da2}.quest-card{display:flex;align-items:center;gap:11px;padding:13px;margin-bottom:9px;border-radius:15px;background:linear-gradient(145deg,#172846,#0e182b);border:1px solid var(--line)}.quest-symbol{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#17366b;border:1px solid #315da2;font-size:20px}.quest-info{flex:1;min-width:0}.quest-info b{display:block;font-size:13px}.quest-info small{display:block;color:var(--muted);font-size:10px}.quest-count{display:flex;align-items:center;gap:5px}.quest-count button{width:30px;height:30px;border:1px solid #315da2;background:#17366b;color:#fff;border-radius:9px;font-size:17px}.quest-count strong{min-width:40px;text-align:center;font-variant-numeric:tabular-nums;font-size:13px}.quest-edit{display:block;border:0;background:transparent;color:#9fc3ff;font-size:10px;padding:4px 0 0;text-align:right}.quest-complete{border-color:#3478ee;background:#142b50}.quest-complete .quest-symbol{background:#245cc0}.quest-banner .progress-wrap{margin:14px 0 0}.quest-banner .progress-label b{color:#a9c9ff}
 </style>
 </head>
 <body>
 <main class="app">
-<header class="top"><div><div class="eyebrow">SEU ESPAÇO • SEU RITMO</div><h1 class="title">Rotina de Férias</h1><div class="subtitle">Disciplina para crescer. Tempo para aproveitar.</div></div><div class="brandmark">🌿</div></header>
+<header class="top"><div><div class="eyebrow">PERSONAL DEVELOPMENT SYSTEM</div><h1 class="title">SYSTEM <span style="color:#3478ee">AWAKENING</span></h1><div class="subtitle">DISCIPLINE • KNOWLEDGE • EVOLUTION</div></div><div class="brandmark">✦</div></header>
 <div class="datebar"><strong id="todayLabel">Seu dia</strong><span id="dateLabel"></span></div>
-<section class="stats"><div class="stat"><small>Tarefas da rotina</small><b id="doneCount">0/15</b><small>concluídas hoje</small></div><div class="stat"><small>Progresso</small><b id="percent">0%</b><small>um passo de cada vez</small></div></section>
+<section class="stats"><div class="stat"><small>MISSÕES DA ROTINA</small><b id="doneCount">0/15</b><small>concluídas hoje</small></div><div class="stat"><small>Progresso</small><b id="percent">0%</b><small>um passo de cada vez</small></div></section>
 <div class="progress-wrap"><div class="progress-label"><span>Progresso diário</span><span id="progressText">0 de 15</span></div><div class="bar"><i id="progressBar"></i></div></div>
-<nav class="tabs" aria-label="Seções">
+<nav class="tabs" aria-label="Seções" style="grid-template-columns:repeat(3,1fr)">
 <button class="tab active" data-tab="routine"><span class="tabicon">☀️</span>Rotina</button>
 <button class="tab" data-tab="todo"><span class="tabicon">☑️</span>To-do</button>
 <button class="tab" data-tab="week"><span class="tabicon">📅</span>Semana</button>
 <button class="tab" data-tab="guide"><span class="tabicon">📖</span>Guia</button>
+<button class="tab" data-tab="calendar"><span class="tabicon">🗓️</span>Histórico</button>
+<button class="tab" data-tab="habits"><span class="tabicon">✦</span>Hábitos</button>
+<button class="tab" data-tab="quests"><span class="tabicon">⚔️</span>Missões</button>
 </nav>
-<section id="routine"><div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div><div id="routineList"></div><div class="note">Os horários são referências flexíveis. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia.</div><button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button></section>
+<section id="routine"><div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div><div id="routineList"></div><div class="note">Os horários são referências flexíveis. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia.</div><button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button>
+<div class="section-head"><h2>Personalizar rotina</h2><span class="muted">Adicionar / editar / remover</span></div>
+<div class="card"><div class="muted">Adicione um compromisso à rotina diária. Para alterar ou excluir um item existente, use os botões ao lado dele.</div>
+<form id="routineForm" class="routine-add"><input id="newTime" maxlength="12" placeholder="08:00" aria-label="Horário"><input id="newTitle" maxlength="60" placeholder="Nome da atividade" required aria-label="Nome"><input id="newDuration" maxlength="20" placeholder="1h" aria-label="Duração"><input id="newDesc" maxlength="220" placeholder="Breve descrição (opcional)" aria-label="Descrição"><button class="btn" type="submit">＋ Adicionar à rotina</button></form></div>
+</section>
 <section id="todo" class="hidden"><div class="section-head"><h2>Minhas tarefas</h2><span class="muted">Extras do dia</span></div><div class="card"><div class="muted">Anote algo que você quer resolver hoje.</div><form class="addrow" id="todoForm"><input id="todoInput" maxlength="100" placeholder="Ex.: revisar funções..." autocomplete="off"><button class="btn" type="submit">Adicionar</button></form><div id="todoList" style="margin-top:12px"></div><div class="note">As tarefas extras ficam salvas neste aparelho e são organizadas por dia.</div></div></section>
 <section id="week" class="hidden">
 <div class="section-head"><h2>Plano semanal</h2><span class="muted">Estudo + vida</span></div>
@@ -57,10 +69,30 @@
 <div class="group-title">OUTROS MOMENTOS</div><div id="guideList"></div>
 <div class="note">Ajuste os treinos à sua experiência e às aulas de capoeira. Não tente compensar dias perdidos com sessões dobradas. Se houver dor, mal-estar ou cansaço persistente, interrompa e converse com um responsável/profissional.</div>
 </section>
-<div class="footer">Seus dados ficam armazenados neste aparelho, neste navegador.</div>
+
+<section id="calendar" class="hidden"><div class="section-head"><h2>Histórico de progresso</h2><span class="muted">Dias concluídos</span></div>
+<div class="card"><div class="calendar-head"><button class="mini-btn" id="prevMonth" aria-label="Mês anterior">‹</button><strong id="monthTitle">Mês</strong><button class="mini-btn" id="nextMonth" aria-label="Próximo mês">›</button></div>
+<div class="calendar-grid" id="calendarGrid"></div><div class="legend"><span>Dia com progresso</span><span>Rotina completa</span></div><div id="selectedDayDetail" class="day-detail">Selecione um dia para ver o resumo.</div></div>
+<div class="card"><div class="group-title">RESUMO DO MÊS</div><div class="stats"><div class="stat"><small>Dias com atividade</small><b id="activeDays">0</b></div><div class="stat"><small>Média de conclusão</small><b id="monthAverage">0%</b></div></div></div>
+<div class="note">O histórico começa a contar a partir do uso desta versão. As marcações futuras ficam salvas neste navegador e aparelho. Dias anteriores sem registro não serão preenchidos automaticamente.</div></section>
+<section id="habits" class="hidden"><div class="section-head"><h2>Habit tracker</h2><span class="muted">Consistência, não perfeição</span></div>
+<div class="card"><div class="calendar-head"><strong id="habitDate"></strong><span class="muted" id="habitCount">0 hábitos hoje</span></div><div id="habitList"></div>
+<form id="habitForm" class="addrow"><input id="habitInput" maxlength="55" placeholder="Novo hábito (ex.: ler 20 min)" autocomplete="off"><button class="btn" type="submit">Adicionar</button></form></div>
+<div class="note">Marque os hábitos quando concluir. Use o lápis para renomear e o × para remover. Os registros diários permanecem no histórico.</div></section>
+
+<section id="quests" class="hidden">
+<div class="section-head"><h2>Daily Quests</h2><span class="muted">Missões do dia</span></div>
+<div class="card quest-banner"><div class="eyebrow">DAILY OBJECTIVES • RESET DIÁRIO</div><h2 style="margin:5px 0 2px;font-size:22px">Complete suas missões</h2><div class="muted">Progresso pessoal, sem competir com ninguém. Adapte as metas ao seu nível e à sua disposição.</div><div class="progress-wrap"><div class="progress-label"><span>Missões concluídas</span><b id="questPercent">0%</b></div><div class="bar"><i id="questBar"></i></div></div></div>
+<div class="group-title">CORPO • TREINO LEVE</div><div id="physicalQuests"></div>
+<div class="group-title">MENTE • ESTUDO E LEITURA</div><div id="studyQuests"></div>
+<div class="group-title">CAPOEIRA • TÉCNICA</div><div id="capoeiraQuests"></div>
+<div class="note">As quantidades são referências iniciais, não obrigações. Faça movimentos físicos com técnica confortável, pausas e sem buscar exaustão. Movimentos de capoeira devem ser praticados apenas os que você já aprendeu, preferencialmente em aula e com orientação do professor. Em dia de capoeira, a aula já conta como atividade física: não precisa cumprir todas as missões corporais.</div>
+<button class="btn secondary" id="resetQuests">↻ Reiniciar missões de hoje</button>
+</section>
+<div class="footer">SYSTEM AWAKENING • Seus dados ficam armazenados neste aparelho.</div>
 </main>
 <script>
-const routine=[
+let routine=[
 ["Manhã",[
 ["06:30","Acordar","", "🌅","Comece sem pressa: higiene pessoal, arrume o quarto, beba água e tome café da manhã. A ideia é despertar e preparar o ambiente para o dia."],
 ["07:00","Exercício físico","30–60 min","🏋️","Faça o treino planejado para o dia: força, condicionamento ou mobilidade. Nos dias de capoeira, a aula já conta como atividade física. Respeite o descanso."],
@@ -94,19 +126,37 @@ const weekly=[
 ["Domingo","🌙","Descanso, leitura livre e planejamento da próxima semana"]
 ];
 const $=s=>document.querySelector(s);
-const dateKey=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const dateKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const key=()=>`vacation-${dateKey()}`;
-let data={};
-function load(){try{data=JSON.parse(localStorage.getItem(key()))||{done:[],todos:[]}}catch(e){data={done:[],todos:[]}}}
-function save(){localStorage.setItem(key(),JSON.stringify(data));render()}
+const ROUTINE_KEY="vacation-routine-config-v1", HISTORY_KEY="vacation-progress-history-v1", HABIT_KEY="vacation-habits-v1";
+const QUEST_PREFIX="awakening-quests-";
+const questDefaults=[{id:"pushups",group:"physical",icon:"💪",name:"Flexões adaptadas",unit:"repetições",target:5},{id:"squats",group:"physical",icon:"🦵",name:"Agachamentos",unit:"repetições",target:8},{id:"core",group:"physical",icon:"⚡",name:"Abdominais curtos ou dead bug",unit:"repetições",target:8},{id:"pages",group:"study",icon:"📖",name:"Páginas lidas",unit:"páginas",target:5},{id:"questions",group:"study",icon:"🧮",name:"Questões de matemática",unit:"questões",target:5},{id:"queixada",group:"capoeira",icon:"🥋",name:"Queixadas com técnica",unit:"movimentos",target:2},{id:"armada",group:"capoeira",icon:"🥋",name:"Armadas com técnica",unit:"movimentos",target:2},{id:"meiaLua",group:"capoeira",icon:"🥋",name:"Meias-luas de compasso",unit:"movimentos",target:2}];
+let questState={};
+let data={}, history={}, habits=[], routineMonth=new Date(new Date().getFullYear(),new Date().getMonth(),1), selectedHistoryDate=dateKey();
+function loadQuests(){try{questState=JSON.parse(localStorage.getItem(QUEST_PREFIX+dateKey()))||{}}catch(e){questState={}};questDefaults.forEach(q=>{if(!questState[q.id])questState[q.id]={count:0,target:q.target}})}
+function saveQuests(){localStorage.setItem(QUEST_PREFIX+dateKey(),JSON.stringify(questState));history[dateKey()]={...(history[dateKey()]||{}),questDone:questDefaults.filter(q=>questState[q.id].count>=questState[q.id].target).length,questTotal:questDefaults.length};localStorage.setItem(HISTORY_KEY,JSON.stringify(history));renderQuests();renderCalendar()}
+function renderQuests(){const groups={physical:$('#physicalQuests'),study:$('#studyQuests'),capoeira:$('#capoeiraQuests')};Object.values(groups).forEach(x=>x.innerHTML='');let completed=0;questDefaults.forEach(q=>{const st=questState[q.id]||{count:0,target:q.target};const done=st.count>=st.target;if(done)completed++;const row=document.createElement('div');row.className='quest-card'+(done?' quest-complete':'');const ico=document.createElement('div');ico.className='quest-symbol';ico.textContent=q.icon;const info=document.createElement('div');info.className='quest-info';const title=document.createElement('b');title.textContent=q.name;const sub=document.createElement('small');sub.textContent=`Meta: ${st.target} ${q.unit}`;info.append(title,sub);const controls=document.createElement('div');controls.className='quest-count';const minus=document.createElement('button');minus.textContent='−';minus.setAttribute('aria-label','Diminuir progresso');minus.onclick=()=>{questState[q.id].count=Math.max(0,st.count-1);saveQuests()};const val=document.createElement('strong');val.textContent=`${st.count}/${st.target}`;const plus=document.createElement('button');plus.textContent='+';plus.setAttribute('aria-label','Adicionar progresso');plus.onclick=()=>{questState[q.id].count=Math.min(st.target,st.count+1);saveQuests()};controls.append(minus,val,plus);const edit=document.createElement('button');edit.className='quest-edit';edit.textContent='Editar meta';edit.onclick=()=>{const v=prompt(`Meta para ${q.name} (${q.unit}):`,String(st.target));if(v===null)return;const n=Math.max(1,Math.min(100,Number(v)));if(Number.isFinite(n)){questState[q.id].target=n;questState[q.id].count=Math.min(st.count,n);saveQuests()}};info.append(edit);row.append(ico,info,controls);groups[q.group].append(row)});const pct=Math.round(completed/questDefaults.length*100);$('#questPercent').textContent=pct+'%';$('#questBar').style.width=pct+'%'}
+function defaultHabits(){return [{id:"water",name:"Beber água ao longo do dia"},{id:"read",name:"Ler"},{id:"math",name:"Estudar matemática"},{id:"move",name:"Movimentar o corpo"},{id:"philo",name:"Avançar na filosofia"},{id:"sleep",name:"Preparar-se para dormir no horário"}];}
+function load(){
+ try{data=JSON.parse(localStorage.getItem(key()))||{done:[],todos:[]}}catch(e){data={done:[],todos:[]}}
+ try{history=JSON.parse(localStorage.getItem(HISTORY_KEY))||{}}catch(e){history={}}
+ try{habits=JSON.parse(localStorage.getItem(HABIT_KEY))||defaultHabits()}catch(e){habits=defaultHabits()}
+ try{const saved=JSON.parse(localStorage.getItem(ROUTINE_KEY));if(saved&&Array.isArray(saved)){routine=saved}}catch(e){}
+ routine.forEach((g,gi)=>g[1].forEach((t,ti)=>{if(!t[5]){const old=t[0];t[5]=`task-${gi}-${ti}`;if(data.done.includes(old)){data.done=data.done.filter(x=>x!==old);data.done.push(t[5])}}}));
+}
+function snapshot(){const total=allTasks().length;const done=data.done.filter(id=>allTasks().some(t=>t[5]===id)).length;return {done,total,percent:total?Math.round(done/total*100):0,habitsDone:(history[dateKey()]?.habitsDone||[]).length,todosDone:data.todos.filter(t=>t.done).length};}
+function save(){localStorage.setItem(key(),JSON.stringify(data));history[dateKey()]={...(history[dateKey()]||{}),...snapshot(),doneIds:[...data.done],habitsDone:history[dateKey()]?.habitsDone||[]};localStorage.setItem(HISTORY_KEY,JSON.stringify(history));render()}
+function saveRoutine(){localStorage.setItem(ROUTINE_KEY,JSON.stringify(routine));render()}
+function saveHabits(){localStorage.setItem(HABIT_KEY,JSON.stringify(habits));localStorage.setItem(HISTORY_KEY,JSON.stringify(history));renderHabits();renderCalendar()}
 function allTasks(){return routine.flatMap(g=>g[1])}
+function routineGroups(){return routine}
 function renderRoutine(){
  const root=$("#routineList");root.innerHTML="";
- routine.forEach(([group,tasks])=>{
+ routine.forEach(([group,tasks],gi)=>{
   const h=document.createElement("div");h.className="group-title";h.textContent=group;root.append(h);
   const card=document.createElement("div");card.className="card";
-  tasks.forEach(t=>{
-   const id=t[0];const row=document.createElement("label");row.className="task"+(data.done.includes(id)?" done":"");
+  tasks.forEach((t,ti)=>{
+   const id=t[5];const row=document.createElement("div");row.className="task"+(data.done.includes(id)?" done":"");
    const check=document.createElement("input");check.type="checkbox";check.className="check";check.checked=data.done.includes(id);
    check.addEventListener("change",()=>{data.done=check.checked?[...data.done,id]:data.done.filter(x=>x!==id);save()});
    const icon=document.createElement("span");icon.className="taskicon";icon.textContent=t[3];
@@ -116,11 +166,17 @@ function renderRoutine(){
    const dur=document.createElement("span");dur.className="duration";dur.textContent=t[2];
    const name=document.createElement("div");name.className="taskname";name.textContent=t[1];
    const desc=document.createElement("div");desc.className="desc";desc.textContent=t[4];
-   top.append(time,dur);main.append(top,name,desc);row.append(check,icon,main);card.append(row);
-  });
-  root.append(card);
+   top.append(time,dur);main.append(top,name,desc);
+   const actions=document.createElement("div");actions.className="routine-actions";
+   const edit=document.createElement("button");edit.type="button";edit.textContent="✎";edit.title="Editar tarefa";
+   edit.addEventListener("click",()=>editRoutineTask(gi,ti));
+   const del=document.createElement("button");del.type="button";del.textContent="×";del.title="Remover tarefa";
+   del.addEventListener("click",()=>{if(confirm(`Remover “${t[1]}” da rotina?`)){routine[gi][1].splice(ti,1);if(!routine[gi][1].length)routine.splice(gi,1);data.done=data.done.filter(x=>x!==id);saveRoutine();save()}});
+   actions.append(edit,del);row.append(check,icon,main,actions);card.append(row);
+  });root.append(card);
  });
 }
+function editRoutineTask(gi,ti){const t=routine[gi][1][ti];const time=prompt("Horário:",t[0]);if(time===null)return;const title=prompt("Nome da atividade:",t[1]);if(title===null)return;const duration=prompt("Duração:",t[2]);if(duration===null)return;const description=prompt("Descrição:",t[4]);if(description===null)return;const icon=prompt("Ícone ou emoji:",t[3]);if(icon===null)return;routine[gi][1][ti]=[time.trim(),title.trim(),duration.trim(),icon.trim()||"📌",description.trim(),t[5]];saveRoutine()}
 function makeGuideCard(icon,when,title,description){
  const card=document.createElement("article");card.className="guidecard";
  const ico=document.createElement("div");ico.className="guideicon";ico.textContent=icon;
@@ -170,7 +226,7 @@ function renderTodos(){
  });
 }
 function renderStats(){
- const n=allTasks().length,done=data.done.length,p=Math.round(done/n*100);
+ const n=allTasks().length,done=data.done.filter(id=>allTasks().some(t=>t[5]===id)).length,p=n?Math.round(done/n*100):0;
  $("#doneCount").textContent=`${done}/${n}`;$("#percent").textContent=p+"%";
  $("#progressText").textContent=`${done} de ${n}`;$("#progressBar").style.width=p+"%";
 }
@@ -210,17 +266,39 @@ function renderWeek(){
  ["4ª semana","Geometria espacial + análise combinatória; fechar com revisão cumulativa e simulado curto."]
  ].forEach(([t,d],i)=>months.append(makeGuideCard(["1️⃣","2️⃣","3️⃣","4️⃣"][i],"CICLO MENSAL",t,d)));
 }
-function render(){renderRoutine();renderTodos();renderStats();renderWeek();renderGuide()}
+function renderHabits(){
+ const root=$("#habitList");if(!root)return;root.innerHTML="";const today=dateKey();const record=history[today]||{};const checked=record.habitsDone||[];
+ $("#habitDate").textContent=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"});
+ habits.forEach(h=>{const row=document.createElement("div");row.className="habit-row";const c=document.createElement("input");c.type="checkbox";c.className="check";c.checked=checked.includes(h.id);c.addEventListener("change",()=>{const arr=new Set((history[today]?.habitsDone)||[]);c.checked?arr.add(h.id):arr.delete(h.id);const total=allTasks().length;const done=data.done.filter(id=>allTasks().some(t=>t[5]===id)).length;history[today]={...(history[today]||{}),done,total,percent:total?Math.round(done/total*100):0,habitsDone:[...arr],todosDone:data.todos.filter(t=>t.done).length};localStorage.setItem(HISTORY_KEY,JSON.stringify(history));renderHabits();renderCalendar()});const name=document.createElement("div");name.className="habit-name";name.textContent=h.name;const edit=document.createElement("button");edit.className="mini-btn";edit.textContent="✎";edit.addEventListener("click",()=>{const v=prompt("Editar hábito:",h.name);if(v&&v.trim()){h.name=v.trim();saveHabits()}});const del=document.createElement("button");del.className="mini-btn";del.textContent="×";del.addEventListener("click",()=>{if(confirm(`Remover o hábito “${h.name}”?`)){habits=habits.filter(x=>x.id!==h.id);saveHabits()}});row.append(c,name,edit,del);root.append(row)});
+ $("#habitCount").textContent=`${checked.length}/${habits.length} hábitos concluídos`;
+}
+function renderCalendar(){
+ const grid=$("#calendarGrid");if(!grid)return;grid.innerHTML="";const y=routineMonth.getFullYear(),m=routineMonth.getMonth();$("#monthTitle").textContent=routineMonth.toLocaleDateString("pt-BR",{month:"long",year:"numeric"});
+ ["D","S","T","Q","Q","S","S"].forEach(d=>{const el=document.createElement("div");el.className="cal-weekday";el.textContent=d;grid.append(el)});
+ const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();for(let i=0;i<first;i++){const e=document.createElement("div");e.className="cal-day empty";grid.append(e)}
+ let active=0,sum=0;for(let day=1;day<=days;day++){const d=new Date(y,m,day),k=dateKey(d),rec=history[k];const el=document.createElement("button");el.type="button";el.className="cal-day";if(k===dateKey())el.classList.add("today");if(k===selectedHistoryDate)el.classList.add("selected");if(rec&&rec.total){el.classList.add("has-data");active++;sum+=rec.percent||0;if(rec.percent===100)el.classList.add("full")};const n=document.createElement("strong");n.textContent=day;const sm=document.createElement("small");sm.textContent=rec?`${rec.percent||0}%`:"—";el.append(n,sm);el.addEventListener("click",()=>{selectedHistoryDate=k;renderCalendar()});grid.append(el)}
+ const avg=active?Math.round(sum/active):0;$("#activeDays").textContent=active;$("#monthAverage").textContent=avg+"%";
+ const rec=history[selectedHistoryDate];const detail=$("#selectedDayDetail");if(selectedHistoryDate.slice(0,7)!==`${y}-${String(m+1).padStart(2,"0")}`){selectedHistoryDate=dateKey(new Date(y,m,1));}
+ if(rec){const d=new Date(selectedHistoryDate+"T12:00:00");detail.innerHTML=`<b>${d.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"})}</b><br>Rotina: ${rec.done||0}/${rec.total||0} (${rec.percent||0}%) • Hábitos: ${(rec.habitsDone||[]).length} concluídos • To-do: ${rec.todosDone||0} concluídos`}
+ else{const d=new Date(selectedHistoryDate+"T12:00:00");detail.innerHTML=`<b>${d.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"})}</b><br>Nenhum registro salvo para este dia.`}
+}
+
+function render(){renderRoutine();renderTodos();renderStats();renderWeek();renderGuide();renderHabits();renderCalendar();renderQuests()}
 const now=new Date();
 $("#todayLabel").textContent=now.toLocaleDateString("pt-BR",{weekday:"long"});
 $("#dateLabel").textContent=now.toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"});
-load();render();
+load();loadQuests();render();
 document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{
  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===btn));
- ["routine","todo","week","guide"].forEach(id=>$("#"+id).classList.toggle("hidden",id!==btn.dataset.tab));
+ ["routine","todo","week","guide","calendar","habits","quests"].forEach(id=>$("#"+id).classList.toggle("hidden",id!==btn.dataset.tab));
 }));
 $("#todoForm").addEventListener("submit",e=>{e.preventDefault();const text=$("#todoInput").value.trim();if(!text)return;data.todos.push({text,done:false});$("#todoInput").value="";save()});
 $("#resetDay").addEventListener("click",()=>{if(confirm("Reiniciar as marcações da rotina de hoje? Suas tarefas extras serão mantidas.")){data.done=[];save()}});
+$("#routineForm").addEventListener("submit",e=>{e.preventDefault();const time=$("#newTime").value.trim()||"Livre",title=$("#newTitle").value.trim();if(!title)return;const duration=$("#newDuration").value.trim(),desc=$("#newDesc").value.trim();let group=routine.find(g=>g[0]==="Personalizadas");if(!group){group=["Personalizadas",[]];routine.push(group)}group[1].push([time,title,duration,"📌",desc,`custom-${Date.now()}`]);e.target.reset();saveRoutine()});
+$("#habitForm").addEventListener("submit",e=>{e.preventDefault();const name=$("#habitInput").value.trim();if(!name)return;habits.push({id:`habit-${Date.now()}`,name});$("#habitInput").value="";saveHabits()});
+$("#prevMonth").addEventListener("click",()=>{routineMonth=new Date(routineMonth.getFullYear(),routineMonth.getMonth()-1,1);selectedHistoryDate=dateKey(routineMonth);renderCalendar()});
+$("#nextMonth").addEventListener("click",()=>{routineMonth=new Date(routineMonth.getFullYear(),routineMonth.getMonth()+1,1);selectedHistoryDate=dateKey(routineMonth);renderCalendar()});
+$('#resetQuests').addEventListener('click',()=>{if(confirm('Zerar o progresso das missões de hoje?')){questDefaults.forEach(q=>questState[q.id].count=0);saveQuests()}});
 if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}
 </script>
 </body>

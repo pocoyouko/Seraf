@@ -1,12 +1,12 @@
 {
-  "name": "Rotina de Férias",
-  "short_name": "Rotina",
+  "name": "SYSTEM AWAKENING",
+  "short_name": "AWAKENING",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#090e19",
-  "theme_color": "#123a83",
-  "description": "Painel pessoal de rotina, metas, matemática e treinos.",
+  "background_color": "#05080f",
+  "theme_color": "#061329",
+  "description": "Sistema pessoal de missões, hábitos, estudos e evolução.",
   "icons": [
     {
       "src": "icon.svg",
