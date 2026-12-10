@@ -11,7 +11,7 @@
 <style>
 :root{color-scheme:dark;--bg:#090e19;--panel:#111d33;--panel2:#18294a;--line:#263e68;--text:#f3f6ff;--muted:#a8b7d2;--green:#78aaff;--gold:#a9c9ff}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#1c4387 0%,#101a2e 48%,#090e19 80%);color:var(--text);font:15px/1.48 system-ui,-apple-system,Segoe UI,sans-serif}
-.app{max-width:720px;margin:auto;padding:22px 15px 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--green);font-weight:850}.title{font-size:clamp(28px,7vw,38px);line-height:1.1;letter-spacing:-.045em;margin:6px 0}.subtitle{font-size:13px;color:var(--muted)}.brandmark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,#2864c7,#17366e);border:1px solid #477bd0;font-size:24px;flex:none}
+.app{max-width:1240px;margin:auto;padding:22px 22px 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--green);font-weight:850}.title{font-size:clamp(28px,7vw,38px);line-height:1.1;letter-spacing:-.045em;margin:6px 0}.subtitle{font-size:13px;color:var(--muted)}.brandmark{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,#2864c7,#17366e);border:1px solid #477bd0;font-size:24px;flex:none}
 .datebar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 2px 12px}.datebar strong{text-transform:capitalize}.datebar span{font-size:12px;color:var(--muted)}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{padding:14px;border-radius:17px;background:linear-gradient(145deg,#1b3156,#111d33);border:1px solid var(--line)}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font-size:27px;margin:2px 0;font-variant-numeric:tabular-nums}.progress-wrap{margin:13px 2px 0}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:7px}.bar{height:8px;border-radius:99px;background:#263b5f;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3478ee,#9cc2ff);border-radius:99px;transition:width .2s}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:5px;margin:21px 0 15px;background:#0d1628;border:1px solid var(--line);border-radius:15px}.tab{border:0;border-radius:10px;padding:10px 3px;background:transparent;color:var(--muted);font-size:12px;font-weight:750}.tab.active{background:#245cc0;color:#ffffff}.tab .tabicon{display:block;font-size:19px;margin-bottom:3px;filter:drop-shadow(0 1px 2px #0006)}
@@ -50,7 +50,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background:lin
 
 
 /* SYSTEM AWAKENING 7 — Shadow Monarch visual progression */
-.top{background-image:linear-gradient(90deg,rgba(2,7,17,.97),rgba(2,7,17,.70) 48%,rgba(2,7,17,.15)),url('./shadow-realm-banner.png');background-position:center;background-size:cover}
+.top{background-image:linear-gradient(90deg,rgba(2,7,17,.97),rgba(2,7,17,.70) 48%,rgba(2,7,17,.15)),url('./hero-scene.png');background-position:center;background-size:cover}
 .header-sword{position:absolute;right:12%;top:-38px;height:270px;width:auto;opacity:.17;filter:drop-shadow(0 0 12px #a46cff);transform:rotate(12deg);pointer-events:none}
 .hunter-status{width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer;min-height:145px}
 .profile-hint{float:right;color:#a9cfff;font-size:9px;letter-spacing:.12em}
@@ -120,15 +120,74 @@ body.awakening-100 .header-sword{opacity:.65;filter:drop-shadow(0 0 30px #d7a2ff
  .section-banner{min-height:150px}
 }
 
+
+/* ART DIRECTION — SYSTEM AWAKENING */
+:root{--bg:#050711;--panel:#090f20;--panel2:#101a32;--line:#273b72;--green:#8a6bff;--gold:#c5a7ff}
+body{background:radial-gradient(ellipse at 75% 0%,#21104d 0%,#0a1024 42%,#04060e 82%);background-attachment:fixed}
+.top{position:relative;isolation:isolate;min-height:178px;padding:24px 28px;border:1px solid #7654c866;border-radius:20px;overflow:hidden;background-image:linear-gradient(90deg,rgba(3,5,15,.96) 0%,rgba(4,7,20,.78) 42%,rgba(4,7,20,.08) 100%),url('./hero-scene.png');background-position:center 42%;background-size:cover;box-shadow:0 10px 38px #120b35aa}
+.top:after{content:"SHADOW MONARCH SYSTEM";position:absolute;right:22px;bottom:12px;color:#bca2ff;font-size:9px;letter-spacing:.28em;text-shadow:0 0 12px #865cff}
+.title{font-size:clamp(30px,4vw,48px);text-shadow:0 0 20px #5c42bb88}
+.brandmark{background:linear-gradient(145deg,#693ce8,#142d73);border-color:#a27bff;box-shadow:0 0 22px #784aff55}
+.header-sword{height:220px;right:8%;opacity:.23;filter:drop-shadow(0 0 16px #a56bff)}
+.status-panel{grid-template-columns:minmax(0,1.65fr) minmax(280px,.75fr);gap:12px}
+.hunter-status{background:linear-gradient(100deg,#050914ed,#080d1bd9 65%,#171039b8),url('./sung-awakened.png') right center/auto 135% no-repeat;border-color:#815bda88;box-shadow:inset 0 0 28px #7045d533,0 0 22px #4d2b9a22}
+.status-chip{background:linear-gradient(145deg,#0c1530ee,#070b17f2);border-color:#6047a788}
+.stat,.card,.profile-panel{background:linear-gradient(145deg,rgba(12,17,39,.97),rgba(5,8,19,.97));border-color:#55418d88}
+.tabs{background:rgba(4,7,18,.94);border-color:#57418b;box-shadow:0 12px 30px #0007}
+.tab.active{background:linear-gradient(110deg,#5128bc,#123e91);border-color:#a27aff;box-shadow:0 0 20px #7d48ff55}
+.tab .tabicon{filter:drop-shadow(0 0 5px #9b72ff)}
+.section-banner{border-color:#7555bd88;background:linear-gradient(100deg,#050713f5,#0a0d20d9 62%,#170e31a8);box-shadow:inset 0 0 30px #7246d52a,0 8px 24px #0006}
+.section-banner:before{background:linear-gradient(90deg,#050713f7 0%,#080b1be8 42%,#080b1b33 100%)}
+.section-banner .banner-image{opacity:.52;filter:saturate(1.05) contrast(1.05)}
+.banner-routine .banner-image,.banner-todo .banner-image,.banner-guide .banner-image,.banner-quests .banner-image{object-fit:contain;object-position:right center;width:40%;right:2%;filter:drop-shadow(0 0 18px #7953ef88)}
+.banner-todo .sword-banner,.banner-guide .sword-banner{height:170%;width:auto;opacity:.6;right:10%;top:-34%}
+.banner-week .banner-image{width:100%;opacity:.48;object-position:center 50%}
+.banner-calendar .banner-image,.banner-shop .banner-image{object-fit:cover;object-position:center;width:58%;opacity:.52}
+.banner-habits .banner-image{object-fit:contain;object-position:right center;width:42%;opacity:.65;filter:drop-shadow(0 0 18px #8e54ff)}
+.banner-quests .igris-banner{width:auto;height:165%;top:-34%;right:5%;opacity:.72;object-fit:contain}
+.banner-quests .banner-weapon{height:155%;right:24%;opacity:.42}
+.profile-portrait{background:radial-gradient(circle at 80% 40%,#25145a,#070a17 72%);border:1px solid #7756bf}
+.profile-sung{object-fit:contain;object-position:right center;opacity:.95;filter:drop-shadow(0 0 18px #6541c9)}
+.companion-card{background:radial-gradient(circle at 50% 55%,#211044,#080b17 75%);border-color:#7853bd88}
+.companion-card img{object-fit:contain;padding:3px;opacity:.94;filter:drop-shadow(0 0 12px #8c50ff)}
+.igris-card img{object-position:center center}.horse-card img{object-position:center center}
+.btn{background:linear-gradient(135deg,#6338e8,#174da6);border-color:#9a7bff;box-shadow:0 4px 18px #6035d955}
+.btn.secondary,.mini-btn{background:#11152c;border-color:#57418d;color:#d1c2ff}
+.check:checked{background:#7146df;border-color:#a78aff}
+.bar i{background:linear-gradient(90deg,#316ef3,#8d5cff,#d6a5ff)}
+.taskicon,.guideicon,.quest-symbol{background:linear-gradient(145deg,#342064,#0b1c43);border-color:#7755ce;box-shadow:0 0 13px #7948d933}
+.shop-item{background:linear-gradient(145deg,#17103b,#07142d);border-color:#7852c5}
+.coin-pill{border-color:#9a7a37;background:linear-gradient(90deg,#39260d,#211709);color:#ffdc85}
+@media(min-width:761px){
+ .app{padding:24px 28px 48px}
+ .top{min-height:205px}
+ .workspace{grid-template-columns:220px minmax(0,1fr);gap:22px}
+ .tabs{min-height:0}
+ .section-banner{min-height:165px}
+ .profile-panel{grid-template-columns:minmax(0,1.5fr) minmax(280px,.85fr)}
+ .shop-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .app{padding:10px 10px 32px}
+ .top{min-height:170px;padding:20px 16px;background-position:58% center}
+ .header-sword{height:150px;right:2%;top:15px;opacity:.2}
+ .status-panel{grid-template-columns:1fr}
+ .hunter-status{background-size:auto 115%;background-position:right center}
+ .section-banner{min-height:118px}
+ .banner-routine .banner-image,.banner-todo .banner-image,.banner-guide .banner-image,.banner-quests .banner-image{width:42%;right:0}
+ .banner-calendar .banner-image,.banner-shop .banner-image{width:65%}
+ .banner-habits .banner-image{width:45%}
+}
+
 </style>
 </head>
 <body>
 <main class="app">
-<header class="top"><div><div class="eyebrow">HUNTER ASSOCIATION • PERSONAL STATUS</div><h1 class="title">SYSTEM <span style="color:#55aaff">AWAKENING</span></h1><div class="subtitle">DISCIPLINE • KNOWLEDGE • EVOLUTION</div></div><div class="brandmark">✦</div><img class="header-sword" src="./shadow-sword.png" alt=""></header>
+<header class="top"><div><div class="eyebrow">HUNTER ASSOCIATION • PERSONAL STATUS</div><h1 class="title">SYSTEM <span style="color:#55aaff">AWAKENING</span></h1><div class="subtitle">DISCIPLINE • KNOWLEDGE • EVOLUTION</div></div><div class="brandmark">✦</div><img class="header-sword" src="./monarch-sword.png" alt=""></header>
 <div class="status-panel"><div class="hunter-status" id="playerStatusToggle" role="button" tabindex="0" aria-expanded="false" aria-controls="playerProfile"><div class="rank">SYSTEM STATUS / PLAYER <span class="profile-hint">▾ VIEW PROFILE</span></div><div class="hunter-name">Hunter</div><div class="muted">Rank E • Awakening Candidate</div><div class="xp-line"><span id="levelLabel">LEVEL 01</span><span id="xpLabel">0 / 100 XP</span></div><div class="bar"><i id="xpBar" style="width:0%"></i></div></div><div class="status-side"><div class="status-chip"><small>LEVEL</small><b id="levelNumber">01</b></div><div class="status-chip"><small>COINS</small><b id="coinBalance">0 ◈</b></div><div class="status-chip"><small>QUESTS TODAY</small><b id="questStatus">0/8</b></div><div class="status-chip"><small>RANK</small><b id="rankStatus">E</b></div></div></div>
 <section class="profile-panel hidden" id="playerProfile" aria-label="Perfil do jogador">
  <div class="profile-portrait"><img class="profile-sung" src="./sung-jinwoo.png" alt="Arte de Sung Jin-Woo"><div class="profile-overlay"><div class="eyebrow">HUNTER PROFILE • AWAKENED</div><h2>PLAYER DATA</h2><p id="profileRank">E-RANK HUNTER</p><div class="profile-meta"><span>LEVEL <b id="profileLevel">01</b></span><span>XP <b id="profileXP">0</b></span><span>COINS <b id="profileCoins">0</b></span></div></div></div>
- <div class="profile-companions"><article class="companion-card igris-card"><img src="./igris.png" alt="Igris, cavaleiro das sombras"><div><b>IGRIS</b><small>SHADOW KNIGHT • GUARDIAN</small></div></article><article class="companion-card horse-card"><img src="./shadow-horse.png" alt="Montaria das sombras"><div><b>SHADOW STEED</b><small>SHADOW MOUNT</small></div></article></div>
+ <div class="profile-companions"><article class="companion-card igris-card"><img src="./igris-awakened.png" alt="Igris, cavaleiro das sombras"><div><b>IGRIS</b><small>SHADOW KNIGHT • GUARDIAN</small></div></article><article class="companion-card horse-card"><img src="./shadow-steed.png" alt="Montaria das sombras"><div><b>SHADOW STEED</b><small>SHADOW MOUNT</small></div></article></div>
  <div class="profile-lore"><b>AWAKENING RECORD</b><p>Seu perfil evolui conforme você conclui atividades, acumula experiência e sobe de nível. Novas camadas visuais são desbloqueadas nos níveis 10, 30, 50 e 100.</p><div id="awakeningStage">ESTÁGIO: DORMANT</div></div>
 </section>
 <div class="card"><div class="group-title">PLAYER ATTRIBUTES</div><div class="attribute-grid"><div class="attribute"><span>STR • FORÇA</span><b id="attrStrength">10</b><div class="bar"><i id="barStrength" style="width:10%"></i></div></div><div class="attribute"><span>INT • INTELIGÊNCIA</span><b id="attrIntelligence">10</b><div class="bar"><i id="barIntelligence" style="width:10%"></i></div></div><div class="attribute"><span>AGI • AGILIDADE</span><b id="attrAgility">10</b><div class="bar"><i id="barAgility" style="width:10%"></i></div></div><div class="attribute"><span>VIT • VITALIDADE</span><b id="attrVitality">10</b><div class="bar"><i id="barVitality" style="width:10%"></i></div></div><div class="attribute"><span>SEN • SENTIDOS</span><b id="attrSense">10</b><div class="bar"><i id="barSense" style="width:10%"></i></div></div></div></div>
@@ -145,13 +204,13 @@ body.awakening-100 .header-sword{opacity:.65;filter:drop-shadow(0 0 30px #d7a2ff
 <button class="tab" data-tab="quests"><span class="tabicon">⚔️</span>Missões</button>
 <button class="tab" data-tab="shop"><span class="tabicon">◈</span>Loja</button>
 </nav><div class="content">
-<section id="routine"><div class="section-banner banner-routine"><img src="./sung-jinwoo.png" alt="" class="banner-image"><div><small>DAILY OPERATIONS</small><b>THE AWAKENING BEGINS</b><span>Uma missão por vez. Um nível por vez.</span></div></div><div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div><div id="routineList"></div><div class="note">Os horários são referências flexíveis. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia.</div><button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button>
+<section id="routine"><div class="section-banner banner-routine"><img src="./hunter-portrait.png" alt="" class="banner-image"><div><small>DAILY OPERATIONS</small><b>THE AWAKENING BEGINS</b><span>Uma missão por vez. Um nível por vez.</span></div></div><div class="section-head"><h2>Checklist do dia</h2><span class="muted">Marque ao concluir</span></div><div id="routineList"></div><div class="note">Os horários são referências flexíveis. Nos dias de capoeira, ela substitui o treino previsto. Ajuste o ritmo conforme sua energia.</div><button class="btn secondary" id="resetDay">↻ Reiniciar checklist de hoje</button>
 <div class="section-head"><h2>Personalizar rotina</h2><span class="muted">Adicionar / editar / remover</span></div>
 <div class="card"><div class="muted">Adicione um compromisso à rotina diária. Para alterar ou excluir um item existente, use os botões ao lado dele.</div>
 <form id="routineForm" class="routine-add"><input id="newTime" maxlength="12" placeholder="08:00" aria-label="Horário"><input id="newTitle" maxlength="60" placeholder="Nome da atividade" required aria-label="Nome"><input id="newDuration" maxlength="20" placeholder="1h" aria-label="Duração"><input id="newDesc" maxlength="220" placeholder="Breve descrição (opcional)" aria-label="Descrição"><button class="btn" type="submit">＋ Adicionar à rotina</button></form></div>
 </section>
-<section id="todo" class="hidden"><div class="section-banner banner-todo"><img src="./shadow-sword.png" alt="" class="banner-image sword-banner"><div><small>FIELD NOTES</small><b>QUEST LOG</b><span>Registre objetivos extras e pendências.</span></div></div><div class="section-head"><h2>Minhas tarefas</h2><span class="muted">Extras do dia</span></div><div class="card"><div class="muted">Anote algo que você quer resolver hoje.</div><form class="addrow" id="todoForm"><input id="todoInput" maxlength="100" placeholder="Ex.: revisar funções..." autocomplete="off"><button class="btn" type="submit">Adicionar</button></form><div id="todoList" style="margin-top:12px"></div><div class="note">As tarefas extras ficam salvas neste aparelho e são organizadas por dia.</div></div></section>
-<section id="week" class="hidden"><div class="section-banner banner-week"><img src="./shadow-realm-banner.png" alt="" class="banner-image"><div><small>STRATEGIC PLANNING</small><b>WEEKLY GATE</b><span>Planeje sua evolução.</span></div></div>
+<section id="todo" class="hidden"><div class="section-banner banner-todo"><img src="./monarch-sword.png" alt="" class="banner-image sword-banner"><div><small>FIELD NOTES</small><b>QUEST LOG</b><span>Registre objetivos extras e pendências.</span></div></div><div class="section-head"><h2>Minhas tarefas</h2><span class="muted">Extras do dia</span></div><div class="card"><div class="muted">Anote algo que você quer resolver hoje.</div><form class="addrow" id="todoForm"><input id="todoInput" maxlength="100" placeholder="Ex.: revisar funções..." autocomplete="off"><button class="btn" type="submit">Adicionar</button></form><div id="todoList" style="margin-top:12px"></div><div class="note">As tarefas extras ficam salvas neste aparelho e são organizadas por dia.</div></div></section>
+<section id="week" class="hidden"><div class="section-banner banner-week"><img src="./shadow-citadel.png" alt="" class="banner-image"><div><small>STRATEGIC PLANNING</small><b>WEEKLY GATE</b><span>Planeje sua evolução.</span></div></div>
 <div class="section-head"><h2>Plano semanal</h2><span class="muted">Estudo + vida</span></div>
 <div class="card"><div class="group-title">METAS DA SEMANA</div><div id="weeklyGoals"></div></div>
 <div class="card"><div class="group-title">MATEMÁTICA • DIA A DIA</div><div id="mathWeek"></div></div>
@@ -159,7 +218,7 @@ body.awakening-100 .header-sword{opacity:.65;filter:drop-shadow(0 0 30px #d7a2ff
 <div class="section-head"><h2>Metas do mês</h2><span class="muted">Ciclo de 4 semanas</span></div><div id="monthlyGoals"></div>
 <div class="note">O planejamento é uma trilha sugerida, não uma obrigação rígida. Se um conteúdo exigir mais tempo, conclua-o antes de avançar.</div>
 </section>
-<section id="guide" class="hidden"><div class="section-banner banner-guide"><img src="./shadow-sword.png" alt="" class="banner-image sword-banner"><div><small>HUNTER MANUAL</small><b>TRAINING ARCHIVES</b><span>Conhecimento é uma habilidade.</span></div></div>
+<section id="guide" class="hidden"><div class="section-banner banner-guide"><img src="./monarch-sword.png" alt="" class="banner-image sword-banner"><div><small>HUNTER MANUAL</small><b>TRAINING ARCHIVES</b><span>Conhecimento é uma habilidade.</span></div></div>
 <div class="section-head"><h2>Guias práticos</h2><span class="muted">Como executar</span></div>
 <div class="group-title">TREINAMENTO FÍSICO</div><div id="trainingGuide"></div>
 <div class="group-title">MÉTODO DE ESTUDO • MATEMÁTICA</div><div id="mathGuide"></div>
@@ -167,17 +226,17 @@ body.awakening-100 .header-sword{opacity:.65;filter:drop-shadow(0 0 30px #d7a2ff
 <div class="note">Ajuste os treinos à sua experiência e às aulas de capoeira. Não tente compensar dias perdidos com sessões dobradas. Se houver dor, mal-estar ou cansaço persistente, interrompa e converse com um responsável/profissional.</div>
 </section>
 
-<section id="calendar" class="hidden"><div class="section-banner banner-calendar"><img src="./shadow-horse.png" alt="" class="banner-image horse-banner"><div><small>RECORD OF THE HUNTER</small><b>PROGRESS CHRONICLE</b><span>Cada dia deixa uma marca.</span></div></div><div class="section-head"><h2>Histórico de progresso</h2><span class="muted">Dias concluídos</span></div>
+<section id="calendar" class="hidden"><div class="section-banner banner-calendar"><img src="./shadow-realm-banner.png" alt="" class="banner-image horse-banner"><div><small>RECORD OF THE HUNTER</small><b>PROGRESS CHRONICLE</b><span>Cada dia deixa uma marca.</span></div></div><div class="section-head"><h2>Histórico de progresso</h2><span class="muted">Dias concluídos</span></div>
 <div class="card"><div class="calendar-head"><button class="mini-btn" id="prevMonth" aria-label="Mês anterior">‹</button><strong id="monthTitle">Mês</strong><button class="mini-btn" id="nextMonth" aria-label="Próximo mês">›</button></div>
 <div class="calendar-grid" id="calendarGrid"></div><div class="legend"><span>Dia com progresso</span><span>Rotina completa</span></div><div id="selectedDayDetail" class="day-detail">Selecione um dia para ver o resumo.</div></div>
 <div class="card"><div class="group-title">RESUMO DO MÊS</div><div class="stats"><div class="stat"><small>Dias com atividade</small><b id="activeDays">0</b></div><div class="stat"><small>Média de conclusão</small><b id="monthAverage">0%</b></div></div></div>
 <div class="note">O histórico começa a contar a partir do uso desta versão. As marcações futuras ficam salvas neste navegador e aparelho. Dias anteriores sem registro não serão preenchidos automaticamente.</div></section>
-<section id="habits" class="hidden"><div class="section-banner banner-habits"><img src="./igris.png" alt="" class="banner-image igris-banner"><div><small>PASSIVE SKILLS</small><b>HABIT FORGE</b><span>Consistência constrói poder.</span></div></div><div class="section-head"><h2>Habit tracker</h2><span class="muted">Consistência, não perfeição</span></div>
+<section id="habits" class="hidden"><div class="section-banner banner-habits"><img src="./shadow-steed.png" alt="" class="banner-image igris-banner"><div><small>PASSIVE SKILLS</small><b>HABIT FORGE</b><span>Consistência constrói poder.</span></div></div><div class="section-head"><h2>Habit tracker</h2><span class="muted">Consistência, não perfeição</span></div>
 <div class="card"><div class="calendar-head"><strong id="habitDate"></strong><span class="muted" id="habitCount">0 hábitos hoje</span></div><div id="habitList"></div>
 <form id="habitForm" class="addrow"><input id="habitInput" maxlength="55" placeholder="Novo hábito (ex.: ler 20 min)" autocomplete="off"><button class="btn" type="submit">Adicionar</button></form></div>
 <div class="note">Marque os hábitos quando concluir. Use o lápis para renomear e o × para remover. Os registros diários permanecem no histórico.</div></section>
 
-<section id="quests" class="hidden"><div class="section-banner banner-quests"><img src="./igris.png" alt="" class="banner-image igris-banner"><img src="./shadow-sword.png" alt="" class="banner-weapon"><div><small>DAILY SYSTEM REQUEST</small><b>DAILY QUESTS</b><span>Complete seus objetivos.</span></div></div>
+<section id="quests" class="hidden"><div class="section-banner banner-quests"><img src="./igris-awakened.png" alt="" class="banner-image igris-banner"><img src="./shadow-sword.png" alt="" class="banner-weapon"><div><small>DAILY SYSTEM REQUEST</small><b>DAILY QUESTS</b><span>Complete seus objetivos.</span></div></div>
 <div class="section-head"><h2>Daily Quests</h2><span class="muted">Missões do dia</span></div>
 <div class="card quest-banner"><div class="eyebrow">DAILY OBJECTIVES • RESET DIÁRIO</div><h2 style="margin:5px 0 2px;font-size:22px">Complete suas missões</h2><div class="muted">Cada missão concluída rende 4 moedas. Metas são ajustáveis; movimentos de capoeira são opcionais nos dias sem aula.</div><div class="progress-wrap"><div class="progress-label"><span>Missões concluídas</span><b id="questPercent">0%</b></div><div class="bar"><i id="questBar"></i></div></div></div>
 <div class="group-title">CORPO • TREINO LEVE</div><div id="physicalQuests"></div>
@@ -187,7 +246,7 @@ body.awakening-100 .header-sword{opacity:.65;filter:drop-shadow(0 0 30px #d7a2ff
 <button class="btn secondary" id="resetQuests">↻ Reiniciar missões de hoje</button>
 </section>
 
-<section id="shop" class="hidden"><div class="section-banner banner-shop"><img src="./shadow-horse.png" alt="" class="banner-image horse-banner"><div><small>EXCHANGE • REWARD ROOM</small><b>SHADOW MARKET</b><span>Troque moedas por recompensas.</span></div></div><div class="section-head"><h2>Hunter Store</h2><span class="coin-pill">◈ <span id="shopBalance">0</span> moedas</span></div>
+<section id="shop" class="hidden"><div class="section-banner banner-shop"><img src="./hunter-bg.png" alt="" class="banner-image horse-banner"><div><small>EXCHANGE • REWARD ROOM</small><b>SHADOW MARKET</b><span>Troque moedas por recompensas.</span></div></div><div class="section-head"><h2>Hunter Store</h2><span class="coin-pill">◈ <span id="shopBalance">0</span> moedas</span></div>
 <div class="card quest-banner"><div class="eyebrow">REWARD EXCHANGE • SYSTEM SHOP</div><h2 style="margin:5px 0;font-size:22px">Troque moedas por lazer</h2><p class="coin-note">Conclua atividades reais para ganhar moedas. Ao resgatar um item, ele entra no seu inventário como tempo de lazer autorizado. As moedas não compram tempo extra de sono: planeje seus resgates dentro do seu tempo livre.</p></div>
 <div class="shop-grid" id="shopItems"></div>
 <div class="section-head"><h2>Inventário de recompensas</h2><span class="muted">Itens resgatados</span></div><div class="card" id="inventory"><div class="muted">Nenhuma recompensa resgatada ainda.</div></div>
