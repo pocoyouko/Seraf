@@ -1,0 +1,18 @@
+{
+  "name": "SYSTEM AWAKENING",
+  "short_name": "AWAKENING",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03040b",
+  "theme_color": "#160d2b",
+  "description": "Sistema pessoal de missões, níveis, atributos e recompensas.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
