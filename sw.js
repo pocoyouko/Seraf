@@ -1,5 +1,0 @@
-const CACHE="system-awakening-v8";
-const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg","./hunter-bg.png","./shadow-realm-banner.png","./sung-jinwoo.png","./igris.png","./shadow-sword.png","./shadow-horse.png","./system-banner.png","./hero-scene.png","./shadow-citadel.png","./hunter-portrait.png","./igris-awakened.png","./shadow-steed.png","./monarch-sword.png","./sung-awakened.png"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(caches.match(e.request).then(cached=>cached||fetch(e.request).then(response=>{const copy=response.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));return response}).catch(()=>caches.match("./index.html"))))});
